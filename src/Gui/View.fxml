@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Gui.ViewController"
+            prefHeight="500.0" prefWidth="500.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #000000, #2b0000);">
+    <children>
+        <Text layoutX="200.0" layoutY="100.0" text="Cena 1"
+              style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-fill: #ff3b3b;" />
+
+        <Rectangle fx:id="mySquare" x="220.0" y="230.0" width="60.0" height="60.0"
+                   fill="#ff0000" stroke="#ffffff" strokeWidth="2" arcWidth="10" arcHeight="10"/>
+
+        <Button layoutX="215.0" layoutY="150.0" mnemonicParsing="false" onAction="#Top" text="Arriba"
+                style="-fx-background-color: #ff1a1a; -fx-text-fill: #ffffff; -fx-background-radius: 10; -fx-font-size: 14px; -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.5), 5,0,0,1);"/>
+
+        <Button layoutX="205.0" layoutY="390.0" mnemonicParsing="false" onAction="#Bottom" text="Abajo"
+                style="-fx-background-color: #ff1a1a; -fx-text-fill: #ffffff; -fx-background-radius: 10; -fx-font-size: 14px; -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.5), 5,0,0,1);"/>
+
+        <Button layoutX="380.0" layoutY="260.0" mnemonicParsing="false" onAction="#Right" text="Derecha"
+                style="-fx-background-color: #ff1a1a; -fx-text-fill: #ffffff; -fx-background-radius: 10; -fx-font-size: 14px; -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.5), 5,0,0,1);"/>
+
+        <Button layoutX="65.0" layoutY="260.0" mnemonicParsing="false" onAction="#Left" text="Izquierda"
+                style="-fx-background-color: #ff1a1a; -fx-text-fill: #ffffff; -fx-background-radius: 10; -fx-font-size: 14px; -fx-effect: dropshadow(gaussian, rgba(255,0,0,0.5), 5,0,0,1);"/>
+
+        <Button layoutX="60.0" layoutY="20.0" mnemonicParsing="false" onAction="#switchScene1" text="Cena 1"
+                style="-fx-background-color: transparent; -fx-text-fill: #ff4d4d; -fx-font-weight: bold;"/>
+
+        <Button layoutX="170.0" layoutY="20.0" mnemonicParsing="false" onAction="#switchScene2" text="Cena 2"
+                style="-fx-background-color: transparent; -fx-text-fill: #ff4d4d; -fx-font-weight: bold;"/>
+
+        <Button layoutX="280.0" layoutY="20.0" mnemonicParsing="false" onAction="#switchScene3" text="Cena 3"
+                style="-fx-background-color: transparent; -fx-text-fill: #ff4d4d; -fx-font-weight: bold;"/>
+
+        <Button layoutX="390.0" layoutY="20.0" mnemonicParsing="false" onAction="#switchScene4" text="Cena 4"
+                style="-fx-background-color: transparent; -fx-text-fill: #ff4d4d; -fx-font-weight: bold;"/>
+    </children>
+</AnchorPane>
